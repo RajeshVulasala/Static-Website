@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images.jpeg" type="image/jpeg">
+    <title>Loan Approval Prediction SystemMACHINE LEARNING ALGORITHMS FOR INSTRUCTION
+        DETECTION</title>
+        <style>* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .navbar {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .navbar ul {
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .navbar li {
+            margin: 0.5rem 1rem;
+        }
+        
+        .navbar a {
+            position: relative;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            border: 2px solid transparent;
+            border-radius: 5px;
+            transition: color 0.3s;
+            z-index: 1;
+            overflow: -moz-hidden-scrollable;
+        }
+        
+        .navbar a::before {
+            content: "";
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+            border-radius: 5px;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .navbar a:hover::before {
+            opacity: 1;
+        }
+        
+        .navbar a:hover {
+            color: #2c3e50; /* Inverted text color */
+            background-color: white; /* Optional: white background for contrast */
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            width: 90%;
+        }
+        
+        section {
+            margin-bottom: 2.5rem;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-content {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info,
+        .credits-info,
+        .documents-info,
+        .project-info {
+            line-height: 2;
+            font-size: 1rem;
+        }
+        
+        .contact-info a,
+        .documents-info a {
+            color: #34495e;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover,
+        .documents-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .Footer {
+            height: 60px;
+            width: 100%;
+            background-color: #333;
+            color: #f9f9f9;
+            line-height: 1;
+            position: sticky;
+            bottom: 0px;
+            padding-top: 10px;
+            align-items: center;
+            justify-items: center;
+        }
+        
+        /* Mobile-specific styles */
+        @media (max-width: 600px) {
+            .navbar ul {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                display: flex;
+                flex-direction: row;
+                padding: 0 10px;
+                scrollbar-width: none; /* Firefox */
+            }
+        
+            .navbar ul::-webkit-scrollbar {
+                display: none; /* Chrome, Safari */
+            }
+        
+            .navbar li {
+                flex: 0 0 auto;
+                margin: 0.3rem 0.5rem;
+            }
+        
+            .navbar a {
+                font-size: 0.9rem;
+                padding: 0.4rem 0.8rem;
+                white-space: nowrap;
+            }
+        
+            .container {
+                padding: 1rem;
+            }
+        
+            h1 {
+                font-size: 1.5rem;
+            }
+        
+            h2 {
+                font-size: 1.2rem;
+            }
+        
+            p, ul, .contact-info, .credits-info, .documents-info, .project-info {
+                font-size: 0.9rem;
+            }
+        
+            .section-content {
+                padding: 1rem;
+            }
+        }
+        </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#abstract">Abstract</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#literature">Literature Survey</a></li>
+            <li><a href="#proposed">Proposed System</a></li>
+            <li><a href="#development">Development</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#References">References</a></li>
+            <li><a href="#credits">Credits</a></li>
+            <li><a href="#documents">Documents</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>MACHINE LEARNING ALGORITHMS FOR INSTRUCTION
+            DETECTION <br> Domain:Loan Approval Prediction System</h1>
+
+        <section id="abstract">
+            <h2>Abstract</h2>
+            <div class="section-content">
+                <p> Loan approval is a crucial process in the banking and financial sector, where lenders assess
+                    an applicant’s eligibility based on various factors such as credit history, income, employment status,
+                    and other financial parameters. Traditional methods of loan approval are often time-consuming and
+                    prone to human error. To improve efficiency and accuracy, machine learning techniques like the Ran
+                   dom Forest algorithm can be employed to automate and enhance the decision-making process. This
+                    study focuses on developing a predictive model for loan approval using the Random Forest classifier,
+                    a robust ensemble learning method that combines multiple decision trees to improve accuracy and
+                    reduce overfitting. The dataset used includes key financial attributes such as applicant income, loan
+                    amount, credit history, and loan term, among others. The model is trained on historical data to
+                    identify patterns and relationships between applicant characteristics and loan approval outcomes.</p>
+                <p> The process of loan approval is crucial for financial institutions, requiring accurate and efficient
+                    decision-making to minimize risk while maximizing approvals for eligible applicants. This project
+                    utilizes the Random Forest algorithm, a powerful ensemble learning method, to predict loan approvals
+                    based on various applicant features such as credit score, income, employment status, and loan amount.
+                    The model is trained on historical loan data to identify patterns and improve accuracy. The system
+                    aims to automate decision-making, reducing manual errors and processing time while ensuring fairness
+                    and transparency.</p>
+                <p> The proposed system analyzes various applicant features, including credit history, income, employment
+                        status, loan amount, debt-to-income ratio, and other financial indicators, to determine the likelihood
+                        of loan approval. Random Forest, an ensemble learning technique, is chosen due to its robustness, high
+                        accuracy, and ability to handle complex, non-linear relationships in the dataset. The implementation
+                        involves data preprocessing, feature selection, model training, evaluation, and deployment. Perfor
+                       mance metrics such as accuracy, precision, recall, and F1-score are used to assess the effectiveness
+                        of the model. Loan approval is a critical decision-making process for financial institutions, requiring
+                        a balance between minimizing risk and ensuring fair access to credit. To address these challenges,
+                        this project leverages machine learning, specifically the Random Forest algorithm, to automate and
+                        improve the accuracy of loan approval predictions.</p>
+            </div>
+        </section>
+
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <div class="section-content">
+                <p> Loan approval is a crucial process in the financial sector, requiring accurate assessment of
+                    applicants’ eligibility based on factors like income, credit history, and employment details. Manual
+                    evaluation is time- consuming and prone to errors, making machine learning a valuable solution.The
+                    Random Forest algorithm, an ensemble learning method, improves prediction accuracy by combining
+                    multiple decision trees, reducing overfitting, and handling large datasets efficiently. This project aims
+                    to develop a Loan Approval Prediction System using Random Forest to automate decisions, minimize
+                    risk, and enhance efficiency in loan processing.Loan approval prediction helps banks assess an appli
+                   cant’s eligibility based on factors like income, credit history, and loan amount. Using the Random
+                    Forest algorithm, multiple decision trees work together to improve accuracy, reduce overfitting, and
+                    enhance decision-making, making the loan approval process more efficient and reliable.</p>
+                <p> In the modern banking and financial sector, loan approval processes are increasingly reliant
+                    on data-driven decision-making systems to assess the creditworthiness of applicants. However, with
+                    the rise in digital financial services, there is also an increased risk of cyber threats, data breaches, and
+                    fraudulent activities that can compromise the integrity of these systems.This project, titled ”Loan
+                    Approval Prediction Algorithm Using Intrusion Detection System,” aims to develop an intelligent
+                    and secure approach to predicting loan approvals. The core objective is twofold: first, to design a
+                    predictive algorithm that accurately evaluates loan applications based on applicant data; and second,
+                    to integrate an Intrusion Detection System (IDS) that safeguards the algorithm against malicious
+                    activities, unauthorized access, and data manipulation.</p>
+            </div>
+        </section>
+
+        <section id="literature">
+            <h2>Literature Survey</h2>
+            <div class="section-content">
+                <p> Reliable fixed and mobile wireless transmission at high rate plays an important role in current
+                    telecommunication systems[3].Recentre search on space-time coding follows several esstential design
+                    criteria, suchas full diversity, full rate ,minmum determinant etc. Inthis chapter,we will review
+                    these design criteria. Intrusion Detection Systems (IDS) are vital for maintaining these curity and
+                    integrity of computer networks. Traditional IDS mechanisms of tenrely on predefined rule sets or
+                    attack signatures to detect intrusions.While effective in identifying known attacks,these systems fail
+                    when faced with zero-day attacks or newly emerging threat patterns. To address these challenges,
+                    machine learning has been increasingly adopted to enhance the capabilities of IDS.</p>
+                <p> Machine learning enables systems to learn from past data, identify hidden patterns, and
+                    make predictions on future unseen data. In the context of intrusion detection,ML algorithms are
+                    trained using datasets that include both benign and malicious traffic records.These algorithms then
+                    classify incoming traffic based on learned behaviors, there by improving detection rate sandreducing
+                    false positives.</p>
+                <h2>Transmission Model for Multiple-Input Multiple-Output Channels</h2>
+                <p> Consider a wireless communicaton system with Lt transmit and Lr receive antennas. Assume
+                    that we transmit a space-time code word U<br>  <img src="Screenshot 2025-05-02 205032.png" alt="Formula">  In the previous subsection, n is restricted to have only those primefactors in m, if we want to construct
+                    a matrix complete over signal set [4].We next introduce a new method to have a code with arbitar n, but the code is not complete over signal set<br> <img src="Screenshot 2025-05-02 210946.png" alt="formula"> <br>  We have already introduced some elementary design strategy about convolutional encoder and spatial
+                    encoder ,and attained the rank criteria. In thischaper, advanced Design strategy and trade of about
+                    our proposed space-time encoder with linear modulation over fast fading channels will be present
+                    [5].The main design strategy of CE is to maximize minimum possible Hamming distance between any
+                    two distinct code sequence, i.e. to maximize the temporal diversity. The minimum possible Hamming
+                    distance between two distinct code sequences of a CE is called the effective code length(ECL) of the
+                    CE. And, the transfer function matrix. </p>
+            </div>
+        </section>
+
+        <section id="proposed">
+            <h2>Proposed System and Methodology</h2>
+            <div class="section-content">
+                <p>The proposed system focuses on implementing an intelligent Intrusion Detection System using supervised machine learning algorithms. The methodology includes:</p>
+                <ul>
+                    <li><strong>Dataset Selection:</strong>  The NSL-KDD dataset was chosen due to its improved format over KDD99, reducing redun
+                        dancy and addressing class imbalance issues. This dataset contains 41 features and a label indicating
+                         whether the connection is normal or represents a type of attack.</li>
+                    <li><strong>Data Preprocessing:</strong>  Preprocessing includes handling missing values, encoding categorical feature and scaling
+                        numerical values. Label encoding was applied to convert categorical values into integers, and Stan
+                       dardScaler was used for feature normalization.</li>
+                    <li><strong>Feature Selection:</strong>  We applied Pearson Correlation and Recursive Feature Elimination (RFE) to remove irrele
+                        vant or highly correlated features. This improved training efficiency and model generalization.</li>
+                    <li><strong>Algorithms Used:</strong>
+                    <ul>
+                        <li>Decision Tree (DT): Simple, interpretable classifier using node-based decisions.</li>
+                        <li>Random Forest (RF): An ensemble of decision trees offering robustness and high accuracy.</li>
+                        <li>Support Vector Machine (SVM): Finds optimal hyperplanes for binary classification.</li>
+                        <li>K-Nearest Neighbors (KNN): Instance-based classifier using distance metrics.</li>
+                    </ul>
+                </li>
+                </ul>
+                <p>Each algorithm was trained and tested on the processed dataset to compare performance metrics like
+                    accuracy, precision, recall, and F1-score.</p>
+                    <h3>System Block Diagram</h3>
+                    <img src="Screenshot 2025-05-02 211906.png">
+                    <p>The image presents a decision tree designed to guide the process of approving or rejecting a
+                        loan application based on key financial criteria. The decision-making process begins with an initial
+                        evaluation of whether the applicant is employed. If the answer is yes, the focus shifts to assessing
+                        the applicant’s credit score, which serves as the next critical factor in determining the outcome. This
+                        structured approach ensures that employment status acts as the primary filter, directing the evaluation
+                        toward relevant financial indicators.</p>
+                        <p> For applicants who are employed, the decision tree further branches based on their credit
+                            score. A high credit score leads to an approval of the loan, reflecting confidence in the applicant’s
+                            ability to manage debt. Conversely, a low credit score results in a rejection, indicating potential risk.
+                            This step highlights the importance of credit history in the lending decision when employment is
+                            confirmed.</p>
+                            <h3>Flow Diagarm:</h3>
+                            <img src="Screenshot 2025-05-02 212345.png">
+                            <p> The image depicts a flowchart that details the step-by-step process of developing and evalu
+                                ating a machine learning model, beginning with the Collection of Dataset. This initial phase involves
+                                 gathering relevant data from various sources, which forms the backbone of the model’s training. The
+                                 quality, diversity, and comprehensiveness of the dataset are crucial, as they directly affect the model’s
+                                 ability to learn and make accurate predictions. A well-collected dataset sets the stage for successful
+                                 model development, making this step a foundational element of the entire process. Following data
+                                 collection, the workflow progresses to the Cleaning of Dataset, where the raw data is refined to ensure
+                                 its usability. This phase includes tasks such as removing inconsistencies, handling missing values,
+                                 correcting errors, and standardizing data formats, all of which are essential for improving data reli
+                                ability. The cleaned dataset then feeds into the Training Model phase, where the machine learning
+                                 algorithm learns from the data by adjusting its parameters to identify patterns. Subsequently, the
+                                 model is tested in the Test the model On Training Dataset step, evaluating its performance on the
+                                 trained data, though this may not fully reveal its generalization ability. The process concludes with
+                                 Result Analysis.</p>
+            </div>
+        </section>
+
+        <section id="development">
+            <h2>Development</h2>
+            <div class="section-content">
+                <p> <strong>The development and experimentation were carried out using Python 3.10 in a
+                    Jupyter Notebook environment. Various open-source libraries were used:</strong></p>
+                    <ol>
+                        <li>Language: Python</li>
+                        <li>IDE: Jupyter Notebook</li>
+                        <li> Libraries:
+                            <ul>
+                                <li>pandas for data manipulation.</li>
+                                <li>numpy for numerical computations.</li>
+                                <li>matplotlib and seaborn for data visualization.</li>
+                                <li>scikit-learn for model training and evaluation.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <h3>Data Preprocessing:</h3>
+                    <p> Preprocessing is crucial in machine learning. The dataset was cleaned and transformed to
+                        suit model training:</p>
+                        <ul>
+                            <li>Missing values were checked and dropped if found.</li>
+                            <li> Categorical features like protocol type, service, and flag were encoded using label and one-hot
+                                encoding.</li>
+                            <li>Numerical features were scaled using StandardScaler for normalization.</li>
+                            <li>Data splitting was done in an 80:20 ratio for training and testing.</li>
+                        </ul>
+                        <h3>Evaluation Metrics:</h3>
+                        <p>We evaluated the models using four standard classification metrics:</p>
+                        <ul>
+                            <li>Accuracy: Proportion of correctly classified samples</li>
+                            <li>Precision: Proportion of predicted intrusions that were actual intrusions</li>
+                            <li>Recall: Ability to detect all actual intrusions</li>
+                            <li> F1-Score: Harmonic mean of precision and recall</li>
+                        </ul>
+                        <h3>Algorithms Implemented:</h3>
+                        <p> Four algorithms were trained and tested on the dataset:</p>
+                        <ul>
+                            <li>Decision Tree: Used entropy as the split criterion, interpretable but prone to overfitting.</li>
+                            <li>Random Forest: Bagging-based ensemble of trees offering higher accuracy and resistance to
+                                overfitting.</li>
+                            <li>K-Nearest Neighbors (KNN): Distance-based method effective on well-scaled data.</li>
+                            <li>SupportVector Machine (SVM): Finds hyperplane for classification, effective on high-dimensional
+                                space.</li>
+                        </ul>        
+            </div>
+        </section>
+
+        <section id="project">
+            <h2>Project</h2>
+            <div class="section-content">
+                <p class="project-info">The Loan Approval Prediction System project integrates machine learning and cybersecurity to create a robust and secure solution for financial institutions. The project encompasses the development of a predictive model using the Random Forest algorithm, coupled with an Intrusion Detection System (IDS) to safeguard against cyber threats.</p>
+                <ul class="project-info">
+                    <li><strong>Objective:</strong> To automate loan approval decisions with high accuracy while ensuring system security through IDS.</li>
+                    <li><strong>Scope:</strong> Development of a machine learning model, integration of IDS, and evaluation of performance metrics.</li>
+                    <li><strong>Technologies Used:</strong> Python 3.10, Jupyter Notebook, scikit-learn, pandas, numpy, matplotlib, seaborn.</li>
+                    <li><strong>Key Features:</strong> Automated loan approval prediction, real-time intrusion detection, and comprehensive data preprocessing.</li>
+                    <li><strong>Outcomes:</strong> Improved efficiency in loan processing, reduced manual errors, enhanced security against cyber threats.</li>
+                </ul>
+                <p class="project-info">This project serves as a proof-of-concept for modernizing loan approval processes in the financial sector, with potential for scalability and real-world deployment.</p>
+                <h1><strong>This is the link for Live project, View <i>Loan Approval Prediction System</i> <a href="https://vocal-alfajores-cec6a6.netlify.app/" target="_blank">Click here</a></strong></h1>
+            </div>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+            <div class="section-content">
+                <p> In this thesis, we evaluated a space-time coding scheme for linear modulation over Fading chan
+                    nels. We Introduce how to construct matrice easily by division algebras which is of full rank
+                     presented in . This provides the solutions of number of Transmit antennas which is the most
+                     difficult isuue to design spatial encoder. We investigated spatial encoder with QAM with linear
+                     Modulation.With Linear modulation ,we can elastically transfer the size of the alphabet between
+                     convolutional encoder and spatial encoder.We have derived the transmit diversity advantage of
+                     this scheme under the rank criterion. But, in order to achieve a maximal diversity gain, the
+                     decoding complexity becomes a problem. If we choose a higher-level linear modulations like
+                     16-QAM the decoding complexity increases exponentially.A trade-off between the performance
+                     and the complexity is an important research topic in the future. The implementation of machine
+                     learning algorithms for intrusion detection marks a significant step toward intelligent, automated
+                     cybersecurity systems. This project explored and compared multiple supervised learning mod
+                    els including Decision Tree, Random Forest, K-Nearest Neighbors (KNN), and Support Vector
+                     Machine (SVM) for identifying malicious activity within a network. The models were trained
+                     and tested using the NSL-KDD dataset, which provided a reliable benchmark for evaluating
+                     intrusion detection performance.</p>
+                     <p> Throughout the project, it became evident that Random Forest outperformed other models in
+                        terms of accuracy, precision, recall, and F1-score. This can be attributed to its ensemble nature,
+                        which aggregates predictions from multiple decision trees and reduces overfitting. SVM also
+                        showed promising results, particularly after feature scaling, although it required more computa
+                       tion time. KNN was simple to implement but its performance was less consistent, especially in
+                        high-dimensional spaces.</p>
+                        <p>The use of proper data preprocessing techniques—such as encoding categorical variables and nor
+                            malizing features—played a critical role in achieving effective results. Feature selection helped
+                             reduce the model complexity and improved training time without sacrificing accuracy. Visual
+                            ization tools such as confusion matrices and ROC curves provided intuitive ways to assess model
+                            behavior and diagnostic metrics.</p>
+                            <p> Despite achieving positive outcomes, the project highlighted several limitations. The mod
+                                els were trained on a static dataset, and their effectiveness in real-time applications remains
+                                 untested. Additionally, challenges such as class imbalance, high false-positive rates, and com
+                                putational cost must be addressed in future research. Integrating deep learning models, imple
+                                menting real-time streaming analysis, and deploying the system in cloud-based environments
+                                 are some potential directions for further development.</p>
+                                 <p> In conclusion, this study confirms the effectiveness of machine learning algorithms in intrusion
+                                    detection and underscores the potential of intelligent systems in enhancing cybersecurity. With
+                                    additional advancements and deployment in real-world scenarios, ML-based IDS can serve as a
+                                    powerful tool in defending digital infrastructures against evolving cyber threats.</p>
+            </div>
+        </section>
+
+        <section id="References">
+            <h2>References</h2>
+            <div class="section-content">
+                <ol>
+                    <li> G. J. Foschini and M. J. Gans, “On limits of wireless communications in a fading environment
+                        when using multiple antennas,” Wireless Personal Commun., vol. 6, pp. 311-335, Mar. 1998.</li>
+                    <li>I. E. Teletar, “Capacity of multi-antenna Gaussian channels,” Europ. Trans. Telecom-mun.,
+                        vol. 10, pp. 585-595, Nov./Dec. 1999.</li>
+                    <li> V. Tarokh, N. Seshadri, and A. R. Calderbank, “Space-time codes for high data rate wireless
+                        communication: performance criterion and code construction,”IEEE Trans. Inform. Theory,
+                        vol. 44, no. 2, pp. 744-765, Mar. 1998.</li>
+                    <li> M. R. Bell, J.-C. Guey, M. P. Fitz, and W. Kou, “Signal design for transmitter diversity
+                        wireless communication systems over Rayleigh fading channels,” IEEE Trans. Commun.,
+                        vol. 47, Apr 1999.</li>
+                    <li>S. M. Alamouti, “A simple transmit diversity technique for wireless communications,”IEEE
+                        J. Select. Areas Commun., vol. 16, pp. 1451-1458, Oct. 1998.IEEE Trans. Commun., vol.
+                        47, Apr 1999.</li>
+                    <li>B. A. Sethuraman, B. S. Rajan, and V. Shashidhar, “Full-diversity, high-rate space-time
+                        block codes from division algebras,”IEEE Trans. Inform. Theory, vol. 49, no. 10, pp. 2596
+                       2616, Oct. 2003.</li>
+                    <li> M. Tavallaee, E. Bagheri, W. Lu and A. A. Ghorbani, ”A detailed analysis of the KDD
+                        CUP 99 data set,” in Proceedings of the IEEE Symposium on Computational Intelligence
+                        for Security and Defense Applications, Ottawa, ON, Canada, 2009.</li>
+                    <li>A. Patcha and J. M. Park, ”An overview of anomaly detection techniques: Existing solutions
+                        and latest technological trends,” Computer Networks, vol. 51, no. 12, pp. 3448-3470, 2007.</li>
+                    <li>N. Moustafa and J. Slay, ”UNSW-NB15: a comprehensive data set for network intrusion
+                        detection systems (UNSW-NB15 network data set),” in Military Communications and In
+                       formation Systems Conference (MilCIS), Canberra, 2015.</li>
+                    <li>D. Dua and C. Graff, ”UCI Machine Learning Repository,” University of California, Irvine,
+                        School of Information and Computer Sciences, 2017.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="credits">
+            <h2>Credits</h2>
+            <div class="section-content">
+                <p class="credits-info">This project was made possible through the contributions of the following individuals and resources:</p>
+                <ul class="credits-info">
+                    <li><strong>Project Lead:</strong> A. REVANTH KUMAR REDDY</li>
+                    <li><strong>Research Team:</strong> A REVANTH KUMAR REDDY, KASI NARENDRA, M. MAHESH REDDY</li>
+                    <li><strong>Data Source:</strong> NSL-KDD DATASET</li>
+                    <li><strong>Acknowledgments:</strong> Special thanks to the Vel Tech University for guiding and support</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="documents">
+            <h2>Documents</h2>
+            <div class="section-content">
+                <p class="documents-info">Access key project documents and resources below:</p>
+                <ul class="documents-info">
+                    <li><a href="revanth_report.pdf" target="_blank">Full Project Report <i> (click here)</i></a></li>
+                    <li><a href="MINOR1_REVIEW_11.pptx" target="_blank">Project Presentation Slides-1 <i> (click here)</i></a></li>
+                    <li><a href="MINOR1_REVIEW_11.pptx" target="_blank">Project Presentation Slides-2 <i> (click here)</i></a></li>
+                    <li><a href="loan_approval_dataset.csv" target="_blank">NSL-KDD Dataset Description <i> (click here)</i></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="section-content">
+                <p class="contact-info"><strong>For inquiries or feedback regarding the Loan Approval Prediction System, please reach out:</strong></p>
+                <ul class="contact-info">
+                    <li>Name: <strong>A. REVANTH KUMAR REDDY</strong></li>
+                    <li>Email: <a href="mailto:info@loanpredictionproject.com">vtu22631@veltech.edu.in</a></li>
+                    <li>Phone/Whatsapp: +91 9182415268</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    <footer class="Footer">
+        <p>A. Revanth Kumar Reddy © 2025 all rights reserved</p>
+        <h6>For Building Static and Dynamic Websites contact Rajesh Vulasala</h6>
+    </footer>
+</body>
+</html>
